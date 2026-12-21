@@ -8,15 +8,15 @@
   "description": "We are back in Douglas with our fourth Boxing Day event. Celebrating four years of bringing people together through music, we’re throwing it down the only way we know how",
   "lineup": [
     {
+      "name": "Brody James",
+      "photo": null
+    },
+    {
       "name": "Yeardos",
       "photo": null
     },
     {
       "name": "Burg b2b Becca Egan",
-      "photo": null
-    },
-    {
-      "name": "Brody James",
       "photo": null
     }
   ]
