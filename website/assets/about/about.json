@@ -36,6 +36,14 @@
   "guestsIntro": "Not everyone plays every night. These are the DJs who've stepped up as guests at Anima events — some for one night, some a few times over.",
   "guests": [
     {
+      "name": "Brody James",
+      "genre": "House",
+      "from": "Isle of Man",
+      "bio": "Musically, Brody draws from the deeper corners of house and techno, taking influence from Chicago and Detroit sounds, with nods to disco, funk, acid, jazz, latin and left field grooves. His approach is rooted in digging, instinct and an appreciation for the unexpected, weaving together raw rhythms, obscure cuts and off-kilter selections",
+      "photo": null,
+      "crop": null
+    },
+    {
       "name": "Allan Vannin",
       "genre": "",
       "from": "",
