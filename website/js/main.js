@@ -11,7 +11,7 @@
       return;
     }
 
-    container.innerHTML = renderHomeUpcoming(upcoming);
+    container.innerHTML = renderUpcomingEvents(upcoming, 3);
   } catch (err) {
     container.innerHTML = '<p class="events-empty">Couldn\'t load events. Refresh to try again.</p>';
     console.error(err);

@@ -1,4 +1,4 @@
-// Events page — renders full Upcoming and Previous lists
+// Events page — next event in full (like the home page), then all other Upcoming and Previous events as cards
 
 (async function () {
   const upcomingEl = document.getElementById('upcoming-events');
@@ -8,7 +8,7 @@
     const { upcoming, previous } = await loadEventsManifest();
 
     upcomingEl.innerHTML = upcoming.length
-      ? upcoming.map((event) => renderEventCard(event, false)).join('')
+      ? renderUpcomingEvents(upcoming)
       : renderUpcomingEmpty();
 
     previousEl.innerHTML = previous.length

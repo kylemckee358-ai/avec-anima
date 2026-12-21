@@ -101,15 +101,16 @@ function renderEventDetail(event, isPrevious, opts = {}) {
   `;
 }
 
-// Home page: the next event shown in full, any others after it as cards
-function renderHomeUpcoming(upcoming) {
+// Home and Events pages: the next event shown in full, any others after it as cards
+// (maxMore limits the cards; the Events page lists them all)
+function renderUpcomingEvents(upcoming, maxMore = Infinity) {
   const [next, ...more] = upcoming;
   const cards = typeof renderEventCard === 'function' ? renderEventCard : artistHelpers.renderEventCard;
   return `
     <div class="home-next-event">${renderEventDetail(next, false, { heading: 'h3', label: false })}</div>
     ${more.length ? `
       <p class="section-label home-more-label">Also Coming Up</p>
-      <div class="event-grid">${more.slice(0, 3).map((e) => cards(e, false)).join('')}</div>
+      <div class="event-grid">${more.slice(0, maxMore).map((e) => cards(e, false)).join('')}</div>
     ` : ''}
   `;
 }
@@ -164,5 +165,5 @@ if (eventRoot) (async function () {
 
 // Lets lib/seo.js reuse the detail renderer when pre-rendering event pages in Node
 if (typeof module !== 'undefined') {
-  module.exports = { renderEventDetail, renderHomeUpcoming };
+  module.exports = { renderEventDetail, renderUpcomingEvents };
 }
