@@ -12,20 +12,25 @@
       "description": "We are back in Douglas with our fourth Boxing Day event. Celebrating four years of bringing people together through music, we’re throwing it down the only way we know how",
       "lineup": [
         {
+          "name": "Brody James",
+          "photo": "assets/about/brody-james-mxwnqry4jse5.jpg",
+          "photoCrop": {
+            "x": 49.1,
+            "y": 2.5,
+            "zoom": 1.6
+          }
+        },
+        {
           "name": "Yeardos",
           "photo": "assets/about/yeardos-mvz41u614r3t.jpg",
           "photoCrop": null
         },
         {
-          "name": "Burg",
-          "photo": "assets/about/burg-mvz41rccxvxe.jpg",
-          "photoCrop": {
-            "x": 0,
-            "y": 23.5,
-            "zoom": 1.3
-          }
+          "name": "Burg b2b Becca Egan",
+          "photo": null
         }
       ],
+      "driveLink": "",
       "aftermovie": null,
       "aftermoviePoster": null,
       "gallery": [],
