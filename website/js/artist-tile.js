@@ -1,5 +1,5 @@
-// Artist tiles — clicking an artist (lineup names on the home, events and event pages; guest cards
-// on the About page) opens a tile with their photo, details and the nights they've played, right
+// Artist tiles — clicking an artist (lineup names on the home, events and event pages; founder,
+// resident and guest cards on the About page) opens a tile with their photo, details and the nights they've played, right
 // where you are. The tiles are built by lib/seo.js into assets/about/artists.json.
 // Without JavaScript (or for an artist with no tile) the links still go to the About page.
 
@@ -49,13 +49,13 @@
 
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    const guestCard = e.target.closest('.guest__open[data-artist]');
-    const link = !guestCard && e.target.closest('a[href*="about.html#artist-"]');
-    if (!guestCard && !link) return;
+    const card = e.target.closest('button[data-artist]');
+    const link = !card && e.target.closest('a[href*="about.html#artist-"]');
+    if (!card && !link) return;
     // Inside an open tile, "More on the About page" is a normal link
     if (link && link.classList.contains('guest-detail__more')) return;
 
-    const slug = guestCard ? guestCard.dataset.artist : link.getAttribute('href').split('#artist-')[1];
+    const slug = card ? card.dataset.artist : link.getAttribute('href').split('#artist-')[1];
     e.preventDefault();
     open(slug).then((opened) => {
       if (!opened && link) window.location.href = link.href;

@@ -1349,6 +1349,45 @@ ul { list-style: none; }
   }
 }
 
+/* Founders + residents: the name is a button stretched over the whole card, opening the artist's tile */
+.founders,
+.resident {
+  position: relative;
+}
+
+.artist-open {
+  padding: 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.artist-open::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.artist-open:focus-visible {
+  outline: none;
+}
+
+.artist-open:focus-visible::after {
+  outline: 2px solid var(--text);
+  outline-offset: -2px;
+}
+
+.resident:hover,
+.founders:hover .founders__photo {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
 /* Resident artists: centred row of cards */
 .about-residents {
   padding-top: 0;
