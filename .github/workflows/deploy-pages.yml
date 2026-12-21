@@ -13,6 +13,10 @@ on:
   # Sent by the online admin after it has put photos/films in the R2 upload bucket
   repository_dispatch:
     types: [process-uploads]
+  # Daily rebuild so events move from Upcoming to Previous once their night is over
+  # (05:00 UTC = 05:00/06:00 on the island, after any late finish)
+  schedule:
+    - cron: "0 5 * * *"
   workflow_dispatch:
 
 permissions:

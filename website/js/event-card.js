@@ -118,13 +118,51 @@ function renderUpcomingEmpty(instagramUrl) {
   `;
 }
 
+// ── Upcoming → Previous by date ──────────────────────────────────────
+// Events are stored in upcoming/ or previous/ folders, but the public site shows an event as
+// previous as soon as its night is over (Isle of Man time), whichever folder it's in.
+// The build applies this (lib/events-data.js), a daily scheduled deploy rebuilds the pages,
+// and loadEventsManifest() applies it again in the browser in case a rebuild hasn't run yet.
+
+// "YYYY-MM-DDTHH:MM" right now on the island
+function islandNow(now = new Date()) {
+  const parts = {};
+  new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+  }).formatToParts(now).forEach((p) => { parts[p.type] = p.value; });
+  return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}`;
+}
+
+// When the night finishes, as "YYYY-MM-DDTHH:MM". An end time earlier than the start time
+// (20:00–02:00) means the next morning; no end time means 06:00 the next morning.
+function eventEnd(event) {
+  const [year, month, day] = event.date.split('-').map(Number);
+  const nextDay = new Date(Date.UTC(year, month - 1, day + 1)).toISOString().slice(0, 10);
+  const { startTime, endTime } = event;
+  if (!endTime) return `${nextDay}T06:00`;
+  const overnight = startTime && endTime < startTime;
+  return `${overnight ? nextDay : event.date}T${endTime}`;
+}
+
+function moveFinishedEvents(manifest, now) {
+  const nowKey = islandNow(now);
+  const finished = manifest.upcoming.filter((e) => e.date && eventEnd(e) <= nowKey);
+  if (!finished.length) return manifest;
+  return {
+    ...manifest,
+    upcoming: manifest.upcoming.filter((e) => !finished.includes(e)),
+    previous: [...finished, ...manifest.previous].sort((a, b) => (b.date || '').localeCompare(a.date || '')),
+  };
+}
+
 async function loadEventsManifest() {
   const res = await fetch('assets/events/manifest.json');
   if (!res.ok) throw new Error('Failed to load events manifest');
-  return res.json();
+  return moveFinishedEvents(await res.json());
 }
 
 // Lets lib/seo.js reuse the card renderer when pre-rendering pages in Node
 if (typeof module !== 'undefined') {
-  module.exports = { renderEventCard, renderUpcomingEmpty, splitArtistName, artistNames, artistSlug, artistHref, linkedArtistNames, photoCropStyle };
+  module.exports = { renderEventCard, renderUpcomingEmpty, splitArtistName, artistNames, artistSlug, artistHref, linkedArtistNames, photoCropStyle, moveFinishedEvents };
 }
