@@ -1,9 +1,42 @@
 {
   "upcoming": [
     {
+      "slug": "anima-4th-birthday",
+      "poster": "assets/events/upcoming/anima-4th-birthday/poster-mxwnbuvdn8k4.jpg",
+      "name": "Anima: 4th Birthday",
+      "date": "2026-12-26",
+      "startTime": "20:00",
+      "endTime": "02:00",
+      "location": "Bench Nightclub",
+      "ticketLink": "https://www.skiddle.com/whats-on/Unknown/Bench-Nightclub/Animas-4th-Birthday/43359499/?fbclid=PAZXh0bgNhZW0DMTAwAHBkb2YCc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGncJs8AfO711bHA0GmnDHNlYmhnEdBoR_5jBeqvpinVgzk7mRY6xCc_vIWjrs_aem_apYNx6NmDFxHx1mXXN-1PQ",
+      "description": "We are back in Douglas with our fourth Boxing Day event. Celebrating four years of bringing people together through music, we’re throwing it down the only way we know how",
+      "lineup": [
+        {
+          "name": "Yeardos",
+          "photo": "assets/about/yeardos-mvz41u614r3t.jpg",
+          "photoCrop": null
+        },
+        {
+          "name": "Burg",
+          "photo": "assets/about/burg-mvz41rccxvxe.jpg",
+          "photoCrop": {
+            "x": 0,
+            "y": 23.5,
+            "zoom": 1.3
+          }
+        }
+      ],
+      "aftermovie": null,
+      "aftermoviePoster": null,
+      "gallery": [],
+      "page": "events/anima-4th-birthday.html"
+    }
+  ],
+  "previous": [
+    {
       "slug": "avec-anima-bench-nightclub-november-2026",
       "poster": "assets/events/upcoming/avec-anima-bench-nightclub-november-2026/poster-mw762bjoe25e.jpg",
-      "name": "Avec Anima: Bench Nightclub November 2026",
+      "name": "Anima: Bench Nightclub November 2026",
       "date": "2026-11-28",
       "startTime": "20:00",
       "endTime": "02:00",
@@ -29,24 +62,32 @@
           "name": "John Bolton",
           "photo": "assets/about/john-bolton-mvz4q0hxcz5c.jpg",
           "photoCrop": null
+        },
+        {
+          "name": "Will Kneale",
+          "photo": null
+        },
+        {
+          "name": "Matt Littman",
+          "photo": "assets/about/matt-littman-mw76uz7ck673.jpg",
+          "photoCrop": null
         }
       ],
+      "driveLink": "",
       "aftermovie": null,
       "aftermoviePoster": null,
       "gallery": [],
       "page": "events/avec-anima-bench-nightclub-november-2026.html"
-    }
-  ],
-  "previous": [
+    },
     {
       "slug": "old-senior-race-day",
       "poster": "assets/events/previous/old-senior-race-day/poster.jpg",
-      "name": "Avec Anima: Old Senior Race Day",
+      "name": "Anima: Old Senior Race Day",
       "date": "2026-06-05",
       "startTime": "21:00",
       "endTime": "02:00",
       "location": "Mad Jacks, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "TT Race Week special at Mad Jacks — Scon headlining, Burg and Yeardos in support, and a vinyl-only closing set from John Bolton.",
       "lineup": [
         {
@@ -208,12 +249,12 @@
     {
       "slug": "boxing-day",
       "poster": "assets/events/previous/boxing-day/poster.jpg",
-      "name": "Avec Anima: Boxing Day",
+      "name": "Anima: Boxing Day",
       "date": "2025-12-26",
       "startTime": "19:30",
       "endTime": "03:00",
       "location": "The Conister Arms, Onchan, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Boxing Day at The Conister Arms — three floors, a vinyl-only closing set from Allan Vannin, and the last Avec Anima night of the year. A proper way to shake off the turkey.",
       "lineup": [
         {
@@ -249,6 +290,7 @@
           }
         }
       ],
+      "driveLink": "",
       "aftermovie": null,
       "aftermoviePoster": null,
       "gallery": [],
@@ -257,12 +299,12 @@
     {
       "slug": "into-the-glen",
       "poster": "assets/events/previous/into-the-glen/poster.jpg",
-      "name": "Avec Anima: Into The Glen",
+      "name": "Anima: Into The Glen",
       "date": "2025-11-01",
       "startTime": "19:00",
       "endTime": "01:00",
       "location": "Glen Mooar Cottage Retreat, Sulby Valley, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "A Halloween night out at Glen Mooar — lanterns, pumpkins, and the Avec Anima residents deep in the valley. Not for the faint-hearted.",
       "lineup": [
         {
@@ -307,6 +349,7 @@
           }
         }
       ],
+      "driveLink": "",
       "aftermovie": null,
       "aftermoviePoster": null,
       "gallery": [],
@@ -315,12 +358,12 @@
     {
       "slug": "jungle-world",
       "poster": "assets/events/previous/jungle-world/poster.jpg",
-      "name": "Avec Anima: Jungle World",
+      "name": "Anima: Jungle World",
       "date": "2025-06-27",
       "startTime": "14:15",
       "endTime": "23:30",
       "location": "Ballaglass Glen, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Full Moon Festival's jungle takeover — three days, three stages worth of names, and a lineup running from Friday afternoon straight through the weekend.",
       "lineup": [
         {
@@ -364,6 +407,7 @@
           }
         }
       ],
+      "driveLink": "",
       "aftermovie": null,
       "aftermoviePoster": null,
       "gallery": [],
@@ -372,12 +416,12 @@
     {
       "slug": "the-night-train",
       "poster": "assets/events/previous/the-night-train/poster.jpg",
-      "name": "Avec Anima: The Night Train",
+      "name": "Anima: The Night Train",
       "date": "2025-04-19",
       "startTime": "20:00",
       "endTime": "02:30",
       "location": "The Railway, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Easter Weekend at The Railway — Josh Dolton topping a night of Avec Anima regulars, running through to 2:30am.",
       "lineup": [
         {
@@ -538,12 +582,12 @@
     {
       "slug": "one-bomb",
       "poster": "assets/events/previous/one-bomb/poster.jpg",
-      "name": "Avec Anima: One Bomb",
+      "name": "Anima: One Bomb",
       "date": "2024-12-26",
       "startTime": "21:00",
       "endTime": "00:00",
       "location": "Mrs Yang's, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Mrs Yang's turned one, and Avec Anima brought the party — Yeardos, Burg, and Connor Hislop on the decks, with an afterparty at Seven Sins running till late.",
       "lineup": [
         {
@@ -696,12 +740,12 @@
     {
       "slug": "sounds-of-summer",
       "poster": "assets/events/previous/sounds-of-summer/poster.jpg",
-      "name": "Avec Anima: Sounds Of Summer",
+      "name": "Anima: Sounds Of Summer",
       "date": "2024-07-26",
       "startTime": "20:30",
       "endTime": "02:00",
       "location": "Bar George, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Cocktails and sunset sets at Bar George — Ben Jones headlining alongside the residents, running from half eight till late.",
       "lineup": [
         {
@@ -856,12 +900,12 @@
     {
       "slug": "house-retreat",
       "poster": "assets/events/previous/house-retreat/poster.jpg",
-      "name": "Avec Anima: House Retreat",
+      "name": "Anima: House Retreat",
       "date": "2024-06-28",
       "startTime": "12:30",
       "endTime": "23:30",
       "location": "Glen Helen, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Three days deep in the woods for Full Moon Festival — a teepee stage, a forest full of speakers, and a lineup that ran from midday straight through to sunrise. One of the biggest Avec Anima takeovers to date.",
       "lineup": [
         {
@@ -1041,12 +1085,12 @@
     {
       "slug": "easter-express",
       "poster": "assets/events/previous/easter-express/poster.jpg",
-      "name": "Avec Anima: Easter Express",
+      "name": "Anima: Easter Express",
       "date": "2024-03-31",
       "startTime": "21:00",
       "endTime": "03:00",
       "location": "The Railway, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "Easter Sunday at The Railway — Paz b2b Jaime Craig, PK, Hamo, Yeardos, and Connor Heath running the night through to 3am.",
       "lineup": [
         {
@@ -1208,12 +1252,12 @@
     {
       "slug": "off-kilter",
       "poster": "assets/events/previous/off-kilter/poster.jpg",
-      "name": "Avec Anima: Off Kilter",
+      "name": "Anima: Off Kilter",
       "date": "2023-12-26",
       "startTime": "21:00",
       "endTime": "02:00",
       "location": "Mrs Yang's, Douglas, Isle of Man",
-      "ticketLink": null,
+      "ticketLink": "",
       "description": "A Boxing Day detour to Mrs Yang's — low light, cherry blossom, and a lineup built for dancing off the last of the year.",
       "lineup": [
         {
