@@ -36,6 +36,14 @@
   "guestsIntro": "Not everyone plays every night. These are the DJs who've stepped up as guests at Anima events — some for one night, some a few times over.",
   "guests": [
     {
+      "name": "Becca Egan",
+      "genre": "House, Garage",
+      "from": "Isle of Man",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
       "name": "Allan Vannin",
       "genre": "",
       "from": "",
