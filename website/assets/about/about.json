@@ -36,14 +36,6 @@
   "guestsIntro": "Not everyone plays every night. These are the DJs who've stepped up as guests at Anima events — some for one night, some a few times over.",
   "guests": [
     {
-      "name": "Enkei",
-      "genre": "Disco, House, Garage, Jungle",
-      "from": "Isle of Man",
-      "bio": "",
-      "photo": "enkei-mxwo9dit1omt.jpg",
-      "crop": null
-    },
-    {
       "name": "Allan Vannin",
       "genre": "",
       "from": "",
@@ -126,6 +118,18 @@
       "bio": "",
       "photo": null,
       "crop": null
+    },
+    {
+      "name": "Enkei",
+      "genre": "Disco, House, Garage, Jungle",
+      "from": "Isle of Man",
+      "bio": "",
+      "photo": "enkei-mxwo9dit1omt.jpg",
+      "crop": {
+        "x": 39.2,
+        "y": 31.6,
+        "zoom": 1.1
+      }
     },
     {
       "name": "Fionn",
