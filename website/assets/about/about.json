@@ -72,6 +72,22 @@
       }
     },
     {
+      "name": "Big Nature",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
+      "name": "Brian Rooney",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
       "name": "Brody James",
       "genre": "House",
       "from": "Isle of Man",
@@ -94,6 +110,14 @@
         "y": 35.8,
         "zoom": 1.4
       }
+    },
+    {
+      "name": "Callum Dunne",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
     },
     {
       "name": "Connor Heath",
@@ -142,6 +166,22 @@
         "y": 45.4,
         "zoom": 1.6
       }
+    },
+    {
+      "name": "Fitz-y",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
+      "name": "Greyhound",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
     },
     {
       "name": "Hamo",
@@ -252,6 +292,22 @@
       "crop": null
     },
     {
+      "name": "Rafa Rey",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
+      "name": "Re-Fresh",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
       "name": "Scon",
       "genre": "",
       "from": "",
@@ -264,6 +320,14 @@
       }
     },
     {
+      "name": "Skillen",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
+    },
+    {
       "name": "Tom Doyle",
       "genre": "",
       "from": "",
@@ -274,6 +338,14 @@
         "y": 32.3,
         "zoom": 1.6
       }
+    },
+    {
+      "name": "Travis Bradshaw",
+      "genre": "",
+      "from": "",
+      "bio": "",
+      "photo": null,
+      "crop": null
     },
     {
       "name": "Will Kneale",

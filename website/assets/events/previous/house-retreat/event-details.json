@@ -3,12 +3,16 @@
   "date": "2024-06-28",
   "startTime": "12:30",
   "endTime": "23:30",
-  "location": "Glen Helen, Isle of Man",
+  "location": "Full Moon Festival, Isle of Man",
   "ticketLink": "",
-  "description": "Three days deep in the woods for Full Moon Festival — a teepee stage, a forest full of speakers, and a lineup that ran from midday straight through to sunrise. One of the biggest Avec Anima takeovers to date.",
+  "description": "Anima's own stage at Full Moon Festival — three days deep in the woods, with a teepee, a forest full of speakers, and a lineup running from midday until late. One of the biggest Avec Anima takeovers to date.",
   "lineup": [
     {
       "name": "Allan Vannin",
+      "photo": null
+    },
+    {
+      "name": "Isle Of Grooves",
       "photo": null
     },
     {
@@ -20,7 +24,31 @@
       "photo": null
     },
     {
+      "name": "Greyhound",
+      "photo": null
+    },
+    {
       "name": "Yeardos",
+      "photo": null
+    },
+    {
+      "name": "Wints",
+      "photo": null
+    },
+    {
+      "name": "Connor Heath",
+      "photo": null
+    },
+    {
+      "name": "Tom Doyle",
+      "photo": null
+    },
+    {
+      "name": "Rafa Rey",
+      "photo": null
+    },
+    {
+      "name": "Fionn",
       "photo": null
     },
     {
@@ -28,7 +56,15 @@
       "photo": null
     },
     {
-      "name": "Fionn",
+      "name": "Skillen",
+      "photo": null
+    },
+    {
+      "name": "Re-Fresh",
+      "photo": null
+    },
+    {
+      "name": "Big Nature",
       "photo": null
     }
   ],

@@ -3,9 +3,9 @@
   "date": "2025-06-27",
   "startTime": "14:15",
   "endTime": "23:30",
-  "location": "Ballaglass Glen, Isle of Man",
+  "location": "Full Moon Festival, Isle of Man",
   "ticketLink": "",
-  "description": "Full Moon Festival's jungle takeover — three days, three stages worth of names, and a lineup running from Friday afternoon straight through the weekend.",
+  "description": "Anima's jungle-themed stage at Full Moon Festival — three days of music, running from Friday afternoon straight through the weekend.",
   "lineup": [
     {
       "name": "Isle Of Grooves",
@@ -28,7 +28,47 @@
       "photo": null
     },
     {
+      "name": "Fionn b2b Brian Rooney (GROB)",
+      "photo": null
+    },
+    {
       "name": "Burg",
+      "photo": null
+    },
+    {
+      "name": "Travis Bradshaw",
+      "photo": null
+    },
+    {
+      "name": "Joe Matthews",
+      "photo": null
+    },
+    {
+      "name": "PK",
+      "photo": null
+    },
+    {
+      "name": "Jaime Craig",
+      "photo": null
+    },
+    {
+      "name": "Harry Adamson",
+      "photo": null
+    },
+    {
+      "name": "Jimmy G",
+      "photo": null
+    },
+    {
+      "name": "Cadence",
+      "photo": null
+    },
+    {
+      "name": "Callum Dunne",
+      "photo": null
+    },
+    {
+      "name": "Hamo",
       "photo": null
     }
   ],

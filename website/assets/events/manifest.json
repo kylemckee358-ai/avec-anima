@@ -337,9 +337,9 @@
       "date": "2025-11-01",
       "startTime": "19:00",
       "endTime": "01:00",
-      "location": "Glen Mooar Cottage Retreat, Sulby Valley, Isle of Man",
+      "location": "The Laxey Glen, Laxey, Isle of Man",
       "ticketLink": "",
-      "description": "A Halloween night out at Glen Mooar — lanterns, pumpkins, and the Avec Anima residents deep in the valley. Not for the faint-hearted.",
+      "description": "A Halloween night out at The Laxey Glen — lanterns, pumpkins, and the Avec Anima residents deep in the glen. Not for the faint-hearted.",
       "lineup": [
         {
           "name": "Yeardos",
@@ -396,9 +396,9 @@
       "date": "2025-06-27",
       "startTime": "14:15",
       "endTime": "23:30",
-      "location": "Ballaglass Glen, Isle of Man",
+      "location": "Full Moon Festival, Isle of Man",
       "ticketLink": "",
-      "description": "Full Moon Festival's jungle takeover — three days, three stages worth of names, and a lineup running from Friday afternoon straight through the weekend.",
+      "description": "Anima's jungle-themed stage at Full Moon Festival — three days of music, running from Friday afternoon straight through the weekend.",
       "lineup": [
         {
           "name": "Isle Of Grooves",
@@ -432,12 +432,89 @@
           }
         },
         {
+          "name": "Fionn b2b Brian Rooney (GROB)",
+          "photo": null,
+          "b2b": [
+            {
+              "name": "Fionn",
+              "photo": "assets/about/fionn-mvz4pz9sqnj1.jpg",
+              "photoCrop": {
+                "x": 53.8,
+                "y": 45.4,
+                "zoom": 1.6
+              }
+            },
+            {
+              "name": "Brian Rooney",
+              "photo": null,
+              "photoCrop": null
+            }
+          ]
+        },
+        {
           "name": "Burg",
           "photo": "assets/about/burg-mvz41rccxvxe.jpg",
           "photoCrop": {
             "x": 0,
             "y": 23.5,
             "zoom": 1.3
+          }
+        },
+        {
+          "name": "Travis Bradshaw",
+          "photo": null
+        },
+        {
+          "name": "Joe Matthews",
+          "photo": null
+        },
+        {
+          "name": "PK",
+          "photo": "assets/about/pk-mvz4pzhrs7c0.jpg",
+          "photoCrop": null
+        },
+        {
+          "name": "Jaime Craig",
+          "photo": "assets/about/jaime-craig-mvz4q12sf0dy.jpg",
+          "photoCrop": {
+            "x": 43.6,
+            "y": 42.8,
+            "zoom": 1.1
+          }
+        },
+        {
+          "name": "Harry Adamson",
+          "photo": null
+        },
+        {
+          "name": "Jimmy G",
+          "photo": "assets/about/jimmy-g-mvz41t11zh6a.jpg",
+          "photoCrop": {
+            "x": 99.6,
+            "y": 28.9,
+            "zoom": 1.1
+          }
+        },
+        {
+          "name": "Cadence",
+          "photo": "assets/about/cadence-mvz41ru1v1uj.jpg",
+          "photoCrop": {
+            "x": 49.7,
+            "y": 35.8,
+            "zoom": 1.4
+          }
+        },
+        {
+          "name": "Callum Dunne",
+          "photo": null
+        },
+        {
+          "name": "Hamo",
+          "photo": "assets/about/hamo-mvz41se2jgek.jpg",
+          "photoCrop": {
+            "x": 0,
+            "y": 31.1,
+            "zoom": 1.2
           }
         }
       ],
@@ -938,9 +1015,9 @@
       "date": "2024-06-28",
       "startTime": "12:30",
       "endTime": "23:30",
-      "location": "Glen Helen, Isle of Man",
+      "location": "Full Moon Festival, Isle of Man",
       "ticketLink": "",
-      "description": "Three days deep in the woods for Full Moon Festival — a teepee stage, a forest full of speakers, and a lineup that ran from midday straight through to sunrise. One of the biggest Avec Anima takeovers to date.",
+      "description": "Anima's own stage at Full Moon Festival — three days deep in the woods, with a teepee, a forest full of speakers, and a lineup running from midday until late. One of the biggest Avec Anima takeovers to date.",
       "lineup": [
         {
           "name": "Allan Vannin",
@@ -950,6 +1027,10 @@
             "y": 39.6,
             "zoom": 2.2
           }
+        },
+        {
+          "name": "Isle Of Grooves",
+          "photo": null
         },
         {
           "name": "Harry Adamson",
@@ -965,9 +1046,43 @@
           }
         },
         {
+          "name": "Greyhound",
+          "photo": null
+        },
+        {
           "name": "Yeardos",
           "photo": "assets/about/yeardos-mvz41u614r3t.jpg",
           "photoCrop": null
+        },
+        {
+          "name": "Wints",
+          "photo": null
+        },
+        {
+          "name": "Connor Heath",
+          "photo": null
+        },
+        {
+          "name": "Tom Doyle",
+          "photo": "assets/about/tom-doyle-mvz41tj0a6tp.jpg",
+          "photoCrop": {
+            "x": 36.6,
+            "y": 32.3,
+            "zoom": 1.6
+          }
+        },
+        {
+          "name": "Rafa Rey",
+          "photo": null
+        },
+        {
+          "name": "Fionn",
+          "photo": "assets/about/fionn-mvz4pz9sqnj1.jpg",
+          "photoCrop": {
+            "x": 53.8,
+            "y": 45.4,
+            "zoom": 1.6
+          }
         },
         {
           "name": "Burg",
@@ -979,13 +1094,16 @@
           }
         },
         {
-          "name": "Fionn",
-          "photo": "assets/about/fionn-mvz4pz9sqnj1.jpg",
-          "photoCrop": {
-            "x": 53.8,
-            "y": 45.4,
-            "zoom": 1.6
-          }
+          "name": "Skillen",
+          "photo": null
+        },
+        {
+          "name": "Re-Fresh",
+          "photo": null
+        },
+        {
+          "name": "Big Nature",
+          "photo": null
         }
       ],
       "aftermovieOrientation": "portrait",
