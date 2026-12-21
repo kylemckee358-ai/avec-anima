@@ -145,9 +145,12 @@ function eventEnd(event) {
   return `${overnight ? nextDay : event.date}T${endTime}`;
 }
 
+function isFinished(event, now) {
+  return Boolean(event.date) && eventEnd(event) <= islandNow(now);
+}
+
 function moveFinishedEvents(manifest, now) {
-  const nowKey = islandNow(now);
-  const finished = manifest.upcoming.filter((e) => e.date && eventEnd(e) <= nowKey);
+  const finished = manifest.upcoming.filter((e) => isFinished(e, now));
   if (!finished.length) return manifest;
   return {
     ...manifest,
@@ -164,5 +167,5 @@ async function loadEventsManifest() {
 
 // Lets lib/seo.js reuse the card renderer when pre-rendering pages in Node
 if (typeof module !== 'undefined') {
-  module.exports = { renderEventCard, renderUpcomingEmpty, splitArtistName, artistNames, artistSlug, artistHref, linkedArtistNames, photoCropStyle, moveFinishedEvents };
+  module.exports = { renderEventCard, renderUpcomingEmpty, splitArtistName, artistNames, artistSlug, artistHref, linkedArtistNames, photoCropStyle, moveFinishedEvents, isFinished };
 }

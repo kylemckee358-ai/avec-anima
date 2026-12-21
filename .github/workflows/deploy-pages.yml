@@ -123,6 +123,24 @@ jobs:
           done < .uploads/processed.txt
           echo "Cleared: $(wc -l < .uploads/processed.txt) upload(s)"
 
+      # ── Finished events → previous/ (same as the admin's Move to Previous) ──
+      # Starts from the latest main each attempt, so an admin edit made meanwhile is never overwritten
+      - name: Move finished events to previous
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            node move-finished-events.js
+            git add -A website/assets/events
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -q -m "Move finished events to previous"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+
       # ── Build + deploy ───────────────────────────────────────────────────
       # Regenerates manifest, event pages, sitemap.xml and llms.txt (no npm install needed)
       - name: Build event pages + SEO files
