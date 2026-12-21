@@ -15,17 +15,25 @@ function initials(name) {
   return name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 }
 
+function renderLineupAvatar(name, photo, crop) {
+  const content = photo
+    ? `<img src="${photo}" alt="${name}" loading="lazy"${artistHelpers.photoCropStyle(crop)}>`
+    : `<span>${initials(name)}</span>`;
+  return `<span class="lineup-item__avatar">${content}</span>`;
+}
+
 // Links to the artist on the About page — the whole pill, or each name for a b2b
 function renderLineupItem(artist) {
   const { name, note } = artistHelpers.splitArtistName(artist.name);
   const names = artistHelpers.artistNames(artist.name);
   const linkWhole = names.length === 1;
-  const avatar = artist.photo
-    ? `<img src="${artist.photo}" alt="${name}" loading="lazy"${artistHelpers.photoCropStyle(artist.photoCrop)}>`
-    : `<span>${initials(name)}</span>`;
+  // A b2b gets one overlapping avatar per artist (artist.b2b is added by lib/events-data.js)
+  const avatars = artist.b2b
+    ? `<span class="lineup-item__avatars">${artist.b2b.map((a) => renderLineupAvatar(a.name, a.photo, a.photoCrop)).join('')}</span>`
+    : renderLineupAvatar(name, artist.photo, artist.photoCrop);
 
   const inner = `
-      <span class="lineup-item__avatar">${avatar}</span>
+      ${avatars}
       <span class="lineup-item__text">
         <span class="lineup-item__name">${linkWhole ? name : artistHelpers.linkedArtistNames(artist.name)}</span>
         ${note ? `<span class="lineup-item__note">${note}</span>` : ''}

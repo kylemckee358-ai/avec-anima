@@ -562,6 +562,17 @@ ul { list-style: none; }
   object-fit: cover;
 }
 
+/* b2b: avatars overlap, with a ring in the page colour to separate them */
+.lineup-item__avatars {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.lineup-item__avatars .lineup-item__avatar + .lineup-item__avatar {
+  margin-left: -12px;
+  box-shadow: 0 0 0 2px var(--bg);
+}
+
 .lineup-item__text {
   display: flex;
   flex-direction: column;

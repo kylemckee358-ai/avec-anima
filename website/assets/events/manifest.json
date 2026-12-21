@@ -27,7 +27,36 @@
         },
         {
           "name": "Burg b2b Becca Egan",
-          "photo": null
+          "photo": null,
+          "b2b": [
+            {
+              "name": "Burg",
+              "photo": "assets/about/burg-mvz41rccxvxe.jpg",
+              "photoCrop": {
+                "x": 0,
+                "y": 23.5,
+                "zoom": 1.3
+              }
+            },
+            {
+              "name": "Becca Egan",
+              "photo": "assets/about/becca-egan-mxwnwn2hfb7t.jpg",
+              "photoCrop": {
+                "x": 51.7,
+                "y": 42.2,
+                "zoom": 1.4
+              }
+            }
+          ]
+        },
+        {
+          "name": "Enkei",
+          "photo": "assets/about/enkei-mxwo9dit1omt.jpg",
+          "photoCrop": {
+            "x": 39.2,
+            "y": 31.6,
+            "zoom": 1.1
+          }
         }
       ],
       "driveLink": "",
@@ -40,7 +69,7 @@
   "previous": [
     {
       "slug": "avec-anima-bench-nightclub-november-2026",
-      "poster": "assets/events/upcoming/avec-anima-bench-nightclub-november-2026/poster-mw762bjoe25e.jpg",
+      "poster": "assets/events/previous/avec-anima-bench-nightclub-november-2026/poster-mw762bjoe25e.jpg",
       "name": "Anima: Bench Nightclub November 2026",
       "date": "2026-11-28",
       "startTime": "20:00",
@@ -1100,7 +1129,27 @@
       "lineup": [
         {
           "name": "Paz b2b Jaime Craig",
-          "photo": null
+          "photo": null,
+          "b2b": [
+            {
+              "name": "Paz",
+              "photo": "assets/about/paz-mvz4q1gw8oz1.jpg",
+              "photoCrop": {
+                "x": 24.5,
+                "y": 19.9,
+                "zoom": 1.3
+              }
+            },
+            {
+              "name": "Jaime Craig",
+              "photo": "assets/about/jaime-craig-mvz4q12sf0dy.jpg",
+              "photoCrop": {
+                "x": 43.6,
+                "y": 42.8,
+                "zoom": 1.1
+              }
+            }
+          ]
         },
         {
           "name": "PK",
